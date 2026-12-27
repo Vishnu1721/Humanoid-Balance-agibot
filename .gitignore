@@ -1,0 +1,14 @@
+.venv/
+vendor/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+artifacts/*.npz
+
+*.mjb
+.venv/
+.voice-venv/
+vendor/
+sdk/
+*Hackathon*.html
+__pycache__/
